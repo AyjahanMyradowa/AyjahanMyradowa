@@ -1,6 +1,3 @@
-### Hi there 👋
-
-Computational Linguistics graduate | Python, NLP, ML & Language Technology
 
 #### Certifications & Badges
 <p align="left">
